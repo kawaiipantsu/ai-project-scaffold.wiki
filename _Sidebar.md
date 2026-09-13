@@ -3,7 +3,7 @@
 - [Home](Home)
 - [🚀 Quick start](Quick-Start)
 - [🗂 Scaffold map](Scaffold-Map)
-- [🤖 AI working agreement](AI-Working-Agreement)
+- [🤖 Content ownership](AI-Working-Agreement)
 - [🌿 Branches and contributions](Branches-and-Contributions)
 - [✅ Validation](Validation)
 - [📦 Releases](Releases)
