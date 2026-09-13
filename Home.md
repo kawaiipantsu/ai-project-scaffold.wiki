@@ -17,6 +17,7 @@ notes. No generated templates or placeholder files are included.
 | Download or populate the scaffold | [🚀 Quick start](Quick-Start) |
 | Understand the repository layout | [🗂 Scaffold map](Scaffold-Map) |
 | Understand who defines the content | [🤖 Content ownership](AI-Working-Agreement) |
+| Commit and prepare a PR | [🛠 Scaffold shortcuts](Scaffold-Shortcuts) |
 | Contribute changes | [🌿 Branches and contributions](Branches-and-Contributions) |
 | Understand current checks | [✅ Validation](Validation) |
 | Publish or verify a ZIP | [📦 Releases](Releases) |
