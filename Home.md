@@ -1,6 +1,6 @@
 # 🧭 AI Project Scaffold
 
-![Scaffold workflow](assets/workflow.svg)
+![Scaffold workflow](https://raw.githubusercontent.com/wiki/kawaiipantsu/ai-project-scaffold/assets/workflow.svg)
 
 **Clear instructions. Visible history. Repeatable project starts.**
 

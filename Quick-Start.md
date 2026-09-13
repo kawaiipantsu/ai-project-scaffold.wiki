@@ -28,7 +28,7 @@ and update relative paths when adopting the template.
 
 ## Visual walkthrough
 
-![Rendered quick-start guide](assets/quick-start.png)
+![Rendered quick-start guide](https://raw.githubusercontent.com/wiki/kawaiipantsu/ai-project-scaffold/assets/quick-start.png)
 
 *Screenshot of this wiki's companion quick-start guide, rendered locally from
 `assets/quick-start.html`; it is a documentation illustration, not a GitHub UI capture.*
